@@ -62,3 +62,4 @@ Diagramy se standardně píší jako **Mermaid uvnitř Markdownu** (`.md`), aby 
 - Když vznikne otázka, na kterou zatím nikdo nezná odpověď, zapíše ji do `open-questions.md`.
 - **Nevymýšlí si fakta o českém právu.** Co závisí na legislativě, uvede jako předpoklad s odkazem na zdroj, nebo jako otevřenou otázku k ověření.
 - Soubory drží krátké a zaměřené; místo duplikování obsahu odkazuje.
+
