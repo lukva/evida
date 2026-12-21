@@ -1,0 +1,6 @@
+.DS_Store
+_to_delete/
+.env
+__pycache__/
+*.pyc
+.venv/
