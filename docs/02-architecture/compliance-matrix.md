@@ -21,6 +21,7 @@ Stav: `planned` (navrženo), `implemented` (hotovo), `verified` (ověřeno teste
 | Kontrola vynášení dat | čl. 32 GDPR | žádné hromadné exporty; stažení jen pověřená osoba s důvodem, auditované | ADR 0011 | audit stažení | planned |
 | S8 Šifrované zálohy v EU | čl. 32 GDPR | zálohy Cloud SQL šifrované Googlem, region EU, přístup jen přes GCP projekt | ADR 0004, ADR 0006, ADR 0011 | konfigurace záloh Cloud SQL | planned |
 | Hodnocení rizik zpracování | čl. 32, čl. 35 GDPR | stručný threat model | threat-model.md | dokument | planned |
+| Ochrana tajemství a oprávnění k infrastruktuře | čl. 32 GDPR | hodnoty tajemství jen v Secret Manageru, ne v kódu ani ve stavu Terraformu; oddělená práva správce a CI | ADR 0014 | revize Terraform kódu a stavu; výpis IAM rolí | planned |
 | S10 RČ ne v klíčích, URL, logech | zadání | UUID klíče, blind index | ADR 0007 | test / revize logů | planned |
 
 Pravidla:

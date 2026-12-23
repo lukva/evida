@@ -1,6 +1,6 @@
 # Přehled architektury
 
-Sestaveno z přijatých ADR 0001–0013 (stav 2026-12-21).
+Sestaveno z přijatých ADR 0001–0014 (stav 2026-12-23).
 
 ```mermaid
 flowchart LR
@@ -20,4 +20,5 @@ Popis:
 - **Úlohy na pozadí**: Cloud Scheduler spouští Cloud Run Jobs (lhůty a úkoly, stažení sankčních seznamů, migrace).
 - **Externí zdroje**: ARES, sankční seznamy EU, ČR, OSN (integrace.md).
 - **Bezpečnost**: povinné MFA (ADR 0009), auditní stopa bez osobních údajů s denním exportem do Archive (ADR 0008), klasifikace C1–C3 (ADR 0011).
+- **Infrastruktura**: Terraform ve dvou vrstvách, `bootstrap` (spouští správce) a `platform` (spouští CI); hodnoty tajemství jen v Secret Manageru, ne ve stavu (ADR 0014).
 - **Provoz**: single-tenant, region europe-west1, náklady ~11–13 USD/měsíc (ADR 0003, 0004, 0006).

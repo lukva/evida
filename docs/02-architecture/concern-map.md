@@ -59,7 +59,7 @@ Přehled všech oblastí, které musí architektura pokrýt. Udržuje se průbě
 |---|---|---|---|---|---|
 | Hosting a region | decided | one-way | S | Google Cloud, Cloud Run, region europe-west1 (Belgie) | ADR 0004, ADR 0006 |
 | Přenositelnost na jiný server | decided | one-way | S | standardní závislosti (Postgres, S3 rozhraní, abstrakce klíčů); mimo GCP docker compose | ADR 0004 |
-| Infrastruktura jako kód | default | two-way | S | Terraform, stav v GCS bucketu | walking-skeleton.md |
+| Infrastruktura jako kód | decided | two-way | S | Terraform, stav v GCS bucketu; vrstvy `bootstrap` (ručně) a `platform` (CI), tajemství mimo stav, heslo k DB generuje Terraform | ADR 0014, walking-skeleton.md |
 | Prostředí | default | two-way | S | lokální (docker compose: Postgres, MinIO) + produkce GCP; testování v produkci s testovacími daty | — |
 | Staging | deferred | two-way | S | návrat: před předáním firmě / před ostrými daty | — |
 | Síťová expozice | default | two-way | L | Cloud Run veřejné HTTPS, HSTS, bezpečnostní hlavičky; Cloud SQL přes vestavěné připojení (Auth Proxy, IAM, SSL), bez autorizovaných sítí; bez IP allowlistu (cena LB + Cloud Armor) | threat-model.md |
