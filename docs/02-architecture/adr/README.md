@@ -15,5 +15,6 @@
 | 0011 | [Klasifikace dat: tři třídy C1–C3 a pravidla pro exporty](0011-klasifikace-dat.md) | Přijato | 2026-12-20 | |
 | 0012 | [Hranice modulů: core, aml, integrations](0012-hranice-modulu.md) | Přijato | 2026-12-20 | |
 | 0013 | [Soft delete dokumentů na 7 dní](0013-soft-delete-dokumentu-7-dni.md) | Přijato | 2026-12-20 | ADR 0010 (bod soft delete) |
+| 0014 | [Infrastruktura jako kód: Terraform ve dvou vrstvách, tajemství mimo stav](0014-iac-terraform.md) | Přijato | 2026-12-23 | |
 
 Stavy: **Navrženo** → **Přijato** → (případně) **Nahrazeno ADR NNNN** nebo **Zastaralé**. Zamítnuté návrhy zůstávají se stavem **Zamítnuto** kvůli historii.
