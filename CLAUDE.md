@@ -55,6 +55,14 @@ Diagramy se standardně píší jako **Mermaid uvnitř Markdownu** (`.md`), aby 
 - Po přijetí ADR aktualizuj `docs/02-architecture/overview.md`.
 - Každé ADR má sekci **Dopad na compliance** (GDPR, AML, bezpečnost) a aktualizuje `compliance-matrix.md`.
 
+## Způsob práce s Gitem
+- **`main` je chráněná větev.** Přímý push do `main` není povolen; každá změna jde přes pull request (PR).
+- **Feature branches.** Každá funkcionalita nebo ucelený kus práce vzniká ve vlastní větvi odbočené z aktuálního `main`.
+  - Pojmenování: `<typ>/<kratky-popis>`, typ je `feature`, `docs`, `adr`, `fix` nebo `chore` (např. `adr/0014-hosting`, `feature/evidence-klientu`).
+  - **Velikost:** jedna větev = jeden smysluplný, samostatně reviewovatelný celek (např. jedno ADR s navazujícími úpravami přehledu a compliance matice, jedna funkce včetně testů). Ne mega-větev na víc nesouvisejících věcí, ale ani samostatná větev na každou drobnost — související drobné úpravy se sdružují.
+  - Větev je krátkodobá: po mergi PR se smaže.
+- Claude větev ani PR nevytváří, necommituje ani nepushuje bez výslovného pokynu. Když práce začíná na `main`, nejdřív navrhne název feature branche.
+
 ## Jak tu Claude pracuje
 - Architektura se vede metodou intake: concern map je tracker pokrytí; nejdřív se rozhodují `one-way` oblasti, pak výchozí volby pro `two-way`. Hodnoty statusů v concern map zůstávají anglicky.
 - Než cokoli navrhne, přečte `docs/00-context/`, rejstřík ADR a přehled architektury.
